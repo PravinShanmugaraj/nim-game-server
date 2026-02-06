@@ -22,3 +22,6 @@ I tested the following:
 - All the error codes listed in the writeup
 - Dropped connections during matchmaking and a live match
 - Messages sent during other player's turn or while waiting for opponent to connect
+
+Executable:
+nimd can be executed in the format "./nimd <port>"

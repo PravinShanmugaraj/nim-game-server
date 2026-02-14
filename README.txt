@@ -1,5 +1,4 @@
 Name: Pravin Shanmugaraj
-NetID: pls96
 
 Design Notes:
 My server is designed to handle concurrent games with the extra credit.
